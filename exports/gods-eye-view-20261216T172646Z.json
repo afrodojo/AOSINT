@@ -1,0 +1,118 @@
+﻿{
+    "exported_at":  "2026-12-16T17:26:48.574Z",
+    "tenant_id":  "ten_5585dce6",
+    "format":  "json",
+    "count":  3,
+    "filters":  {
+                    "includeGlobal":  true,
+                    "source":  "gods-eye-view",
+                    "limit":  500,
+                    "offset":  0,
+                    "sort":  "timestamp",
+                    "order":  "desc"
+                },
+    "observables":  [
+                        {
+                            "id":  "a67a8135-ce97-40c3-b91c-79c5ae4c8ea5",
+                            "tenant_id":  "ten_5585dce6",
+                            "indicator":  "203.0.113.14",
+                            "indicator_key":  "ten_5585dce6::ipv4-addr::203.0.113.14",
+                            "type":  "ipv4-addr",
+                            "source":  "gods-eye-view",
+                            "sources":  [
+                                            "gods-eye-view"
+                                        ],
+                            "confidence":  85,
+                            "tags":  [
+                                         "gods-eye-view",
+                                         "spatial-intel",
+                                         "layer:telemetry"
+                                     ],
+                            "actor":  null,
+                            "metadata":  {
+                                             "layer":  "telemetry",
+                                             "coordinates":  {
+                                                                 "lat":  38.8951,
+                                                                 "lon":  -77.0364
+                                                             },
+                                             "observed_at":  "2026-12-16T17:20:22.4013167Z"
+                                         },
+                            "raw_data":  {
+
+                                         },
+                            "sighting_count":  1,
+                            "first_seen":  "2026-12-16T17:20:22.401+00:00",
+                            "last_seen":  "2026-12-16T17:20:22.401+00:00",
+                            "timestamp":  "2026-12-16T17:20:22.401+00:00",
+                            "job_id":  null
+                        },
+                        {
+                            "id":  "17eb3474-4c40-456c-a167-4951b5e6fea5",
+                            "tenant_id":  "ten_5585dce6",
+                            "indicator":  "198.51.100.88",
+                            "indicator_key":  "ten_5585dce6::ipv4-addr::198.51.100.88",
+                            "type":  "ipv4-addr",
+                            "source":  "gods-eye-view",
+                            "sources":  [
+                                            "gods-eye-view"
+                                        ],
+                            "confidence":  78,
+                            "tags":  [
+                                         "gods-eye-view",
+                                         "spatial-intel",
+                                         "layer:maritime"
+                                     ],
+                            "actor":  null,
+                            "metadata":  {
+                                             "layer":  "maritime",
+                                             "coordinates":  {
+                                                                 "lat":  36.8508,
+                                                                 "lon":  -76.2859
+                                                             },
+                                             "observed_at":  "2026-12-16T17:20:22.4013167Z"
+                                         },
+                            "raw_data":  {
+
+                                         },
+                            "sighting_count":  1,
+                            "first_seen":  "2026-12-16T17:20:22.401+00:00",
+                            "last_seen":  "2026-12-16T17:20:22.401+00:00",
+                            "timestamp":  "2026-12-16T17:20:22.401+00:00",
+                            "job_id":  null
+                        },
+                        {
+                            "id":  "f6e0622c-cc1b-4ab1-86b3-83b54843840b",
+                            "tenant_id":  "ten_5585dce6",
+                            "indicator":  "198.51.100.42",
+                            "indicator_key":  "ten_5585dce6::ipv4-addr::198.51.100.42",
+                            "type":  "ipv4-addr",
+                            "source":  "gods-eye-view",
+                            "sources":  [
+                                            "gods-eye-view"
+                                        ],
+                            "confidence":  80,
+                            "tags":  [
+                                         "gods-eye-view",
+                                         "spatial-intel",
+                                         "layer:telemetry"
+                                     ],
+                            "actor":  null,
+                            "metadata":  {
+                                             "layer":  "telemetry",
+                                             "coordinates":  {
+                                                                 "lat":  38.9072,
+                                                                 "lon":  -77.0369
+                                                             },
+                                             "observed_at":  "2026-12-16T16:27:55.6322691Z"
+                                         },
+                            "raw_data":  {
+
+                                         },
+                            "sighting_count":  1,
+                            "first_seen":  "2026-12-16T16:27:55.632+00:00",
+                            "last_seen":  "2026-12-16T16:27:55.632+00:00",
+                            "timestamp":  "2026-12-16T16:27:55.632+00:00",
+                            "job_id":  null
+                        }
+                    ]
+}

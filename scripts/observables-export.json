@@ -1,0 +1,1028 @@
+﻿[
+    {
+        "id":  "37fb25f1-22f2-4466-a856-b5d33bfc2fea",
+        "tenant_id":  "tenant-default",
+        "indicator":  "ops-admin@meridianlogistics.example#logisticsportal2026",
+        "indicator_key":  "tenant-default::credential-breach::ops-admin@meridianlogistics.example#logisticsportal2026",
+        "type":  "credential-breach",
+        "source":  "dehashed",
+        "sources":  [
+                        "dehashed"
+                    ],
+        "confidence":  90,
+        "tags":  [
+                     "credential-theft",
+                     "breach",
+                     "dehashed",
+                     "verified-breach",
+                     "dataclass:email-addresses",
+                     "dataclass:usernames",
+                     "dataclass:ip-addresses",
+                     "dataclass:passwords",
+                     "dataclass:password-hashes"
+                 ],
+        "actor":  null,
+        "metadata":  {
+                         "breach_name":  "LogisticsPortal2026",
+                         "is_verified":  true,
+                         "data_classes":  [
+                                              "Email addresses",
+                                              "Usernames",
+                                              "IP addresses",
+                                              "Passwords",
+                                              "Password hashes"
+                                          ],
+                         "affected_target":  "ops-admin@meridianlogistics.example",
+                         "has_hash_exposed":  true,
+                         "has_password_exposed":  true,
+                         "matched_record_count":  1
+                     },
+        "raw_data":  {
+                         "is_verified":  true,
+                         "data_classes":  [
+                                              "Email addresses",
+                                              "Usernames",
+                                              "IP addresses",
+                                              "Passwords",
+                                              "Password hashes"
+                                          ],
+                         "database_name":  "LogisticsPortal2026",
+                         "has_hash_exposed":  true,
+                         "has_password_exposed":  true,
+                         "matched_record_count":  1,
+                         "credential_values_redacted":  true
+                     },
+        "sighting_count":  1,
+        "first_seen":  "2026-12-15T21:06:05.098+00:00",
+        "last_seen":  "2026-12-15T21:06:05.098+00:00",
+        "timestamp":  "2026-12-15T21:06:05.098+00:00",
+        "job_id":  null
+    },
+    {
+        "id":  "0496baaf-dfd6-4880-896e-5c0f9d1062e4",
+        "tenant_id":  "tenant-default",
+        "indicator":  "hxxp://lockbit7z2jwcskx[.]onion/post/meridian-holdings",
+        "indicator_key":  "tenant-default::ransomware-leak::hxxp://lockbit7z2jwcskx[.]onion/post/meridian-holdings",
+        "type":  "ransomware-leak",
+        "source":  "ransomwatch",
+        "sources":  [
+                        "ransomwatch"
+                    ],
+        "confidence":  95,
+        "tags":  [
+                     "ransomware",
+                     "extortion",
+                     "leak-site",
+                     "lockbit3",
+                     "sector:transportation",
+                     "country:us"
+                 ],
+        "actor":  "lockbit3",
+        "metadata":  {
+                         "actor":  "lockbit3",
+                         "sector":  "Transportation",
+                         "country":  "US",
+                         "leak_url":  "hxxp://lockbit7z2jwcskx[.]onion/post/meridian-holdings",
+                         "description":  "Archive posted at hxxp://lockbit7z2jwcskx[.]onion/post/meridian-holdings",
+                         "victim_name":  "Meridian Logistics Holdings",
+                         "published_at":  null,
+                         "discovered_at":  "2026-12-15T21:06:03.275Z",
+                         "victim_website":  "meridianlogistics[.]example"
+                     },
+        "raw_data":  {
+                         "country":  "US",
+                         "website":  "meridianlogistics[.]example",
+                         "activity":  "Transportation",
+                         "post_url":  "hxxp://lockbit7z2jwcskx[.]onion/post/meridian-holdings",
+                         "discovered":  "2026-12-15T21:06:03.275Z",
+                         "group_name":  "lockbit3",
+                         "post_title":  "Meridian Logistics Holdings",
+                         "description":  "Archive posted at hxxp://lockbit7z2jwcskx[.]onion/post/meridian-holdings"
+                     },
+        "sighting_count":  1,
+        "first_seen":  "2026-12-15T21:06:03.275+00:00",
+        "last_seen":  "2026-12-15T21:06:03.275+00:00",
+        "timestamp":  "2026-12-15T21:06:03.275+00:00",
+        "job_id":  null
+    },
+    {
+        "id":  "f7c84077-a4c5-4735-99c3-ebde34d5c466",
+        "tenant_id":  "tenant-default",
+        "indicator":  "hxxp://alphvmmm27o3abo[.]onion/victims/helios",
+        "indicator_key":  "tenant-default::ransomware-leak::hxxp://alphvmmm27o3abo[.]onion/victims/helios",
+        "type":  "ransomware-leak",
+        "source":  "ransomwatch",
+        "sources":  [
+                        "ransomwatch"
+                    ],
+        "confidence":  95,
+        "tags":  [
+                     "ransomware",
+                     "extortion",
+                     "leak-site",
+                     "blackcat",
+                     "sector:healthcare",
+                     "country:de"
+                 ],
+        "actor":  "blackcat",
+        "metadata":  {
+                         "actor":  "blackcat",
+                         "sector":  "Healthcare",
+                         "country":  "DE",
+                         "leak_url":  "hxxp://alphvmmm27o3abo[.]onion/victims/helios",
+                         "description":  null,
+                         "victim_name":  "Helios Biotech Labs",
+                         "published_at":  null,
+                         "discovered_at":  "2026-12-15T20:06:03.275Z",
+                         "victim_website":  "heliosbiotech[.]example"
+                     },
+        "raw_data":  {
+                         "country":  "DE",
+                         "website":  "heliosbiotech[.]example",
+                         "activity":  "Healthcare",
+                         "post_url":  "hxxp://alphvmmm27o3abo[.]onion/victims/helios",
+                         "discovered":  "2026-12-15T20:06:03.275Z",
+                         "group_name":  "blackcat",
+                         "post_title":  "Helios Biotech Labs"
+                     },
+        "sighting_count":  1,
+        "first_seen":  "2026-12-15T20:06:03.275+00:00",
+        "last_seen":  "2026-12-15T20:06:03.275+00:00",
+        "timestamp":  "2026-12-15T20:06:03.275+00:00",
+        "job_id":  null
+    },
+    {
+        "id":  "8089611a-dbb7-4e0e-a06d-04c1d61f3544",
+        "tenant_id":  "tenant-default",
+        "indicator":  "ransomware:ragnarlocker:shasun-chemicals-\u0026-drugs-ltd.-leak",
+        "indicator_key":  "tenant-default::ransomware-leak::ransomware:ragnarlocker:shasun-chemicals-\u0026-drugs-ltd.-leak",
+        "type":  "ransomware-leak",
+        "source":  "ransomwatch",
+        "sources":  [
+                        "ransomwatch"
+                    ],
+        "confidence":  80,
+        "tags":  [
+                     "ransomware",
+                     "extortion",
+                     "leak-site",
+                     "ragnarlocker"
+                 ],
+        "actor":  "ragnarlocker",
+        "metadata":  {
+                         "actor":  "ragnarlocker",
+                         "sector":  null,
+                         "country":  null,
+                         "description":  null,
+                         "victim_name":  "Shasun Chemicals \u0026 Drugs Ltd. LEAK",
+                         "published_at":  null,
+                         "discovered_at":  "2020-12-06 00:00:00.000000"
+                     },
+        "raw_data":  {
+                         "discovered":  "2020-12-06 00:00:00.000000",
+                         "group_name":  "ragnarlocker",
+                         "post_title":  "Shasun Chemicals \u0026 Drugs Ltd. LEAK"
+                     },
+        "sighting_count":  1,
+        "first_seen":  "2020-12-06T00:00:00+00:00",
+        "last_seen":  "2020-12-06T00:00:00+00:00",
+        "timestamp":  "2020-12-06T00:00:00+00:00",
+        "job_id":  null
+    },
+    {
+        "id":  "cd558a64-416c-474d-a5f7-c7b3261a2fea",
+        "tenant_id":  "tenant-default",
+        "indicator":  "ransomware:ragnarlocker:jma-energy-leak",
+        "indicator_key":  "tenant-default::ransomware-leak::ransomware:ragnarlocker:jma-energy-leak",
+        "type":  "ransomware-leak",
+        "source":  "ransomwatch",
+        "sources":  [
+                        "ransomwatch"
+                    ],
+        "confidence":  80,
+        "tags":  [
+                     "ransomware",
+                     "extortion",
+                     "leak-site",
+                     "ragnarlocker"
+                 ],
+        "actor":  "ragnarlocker",
+        "metadata":  {
+                         "actor":  "ragnarlocker",
+                         "sector":  null,
+                         "country":  null,
+                         "description":  null,
+                         "victim_name":  "JMA Energy LEAK",
+                         "published_at":  null,
+                         "discovered_at":  "2020-12-05 00:00:00.000000"
+                     },
+        "raw_data":  {
+                         "discovered":  "2020-12-05 00:00:00.000000",
+                         "group_name":  "ragnarlocker",
+                         "post_title":  "JMA Energy LEAK"
+                     },
+        "sighting_count":  1,
+        "first_seen":  "2020-12-05T00:00:00+00:00",
+        "last_seen":  "2020-12-05T00:00:00+00:00",
+        "timestamp":  "2020-12-05T00:00:00+00:00",
+        "job_id":  null
+    },
+    {
+        "id":  "0dfcdd27-aea1-40e9-b9c8-718b862572f0",
+        "tenant_id":  "tenant-default",
+        "indicator":  "ransomware:ragnarlocker:new-files-for-leak-campari-post",
+        "indicator_key":  "tenant-default::ransomware-leak::ransomware:ragnarlocker:new-files-for-leak-campari-post",
+        "type":  "ransomware-leak",
+        "source":  "ransomwatch",
+        "sources":  [
+                        "ransomwatch"
+                    ],
+        "confidence":  80,
+        "tags":  [
+                     "ransomware",
+                     "extortion",
+                     "leak-site",
+                     "ragnarlocker"
+                 ],
+        "actor":  "ragnarlocker",
+        "metadata":  {
+                         "actor":  "ragnarlocker",
+                         "sector":  null,
+                         "country":  null,
+                         "description":  null,
+                         "victim_name":  "New Files For Leak Campari Post",
+                         "published_at":  null,
+                         "discovered_at":  "2020-11-30 00:00:00.000000"
+                     },
+        "raw_data":  {
+                         "discovered":  "2020-11-30 00:00:00.000000",
+                         "group_name":  "ragnarlocker",
+                         "post_title":  "New Files For Leak Campari Post"
+                     },
+        "sighting_count":  1,
+        "first_seen":  "2020-11-30T00:00:00+00:00",
+        "last_seen":  "2020-11-30T00:00:00+00:00",
+        "timestamp":  "2020-11-30T00:00:00+00:00",
+        "job_id":  null
+    },
+    {
+        "id":  "ce5ded99-edea-4385-a07e-31dde6ae24c0",
+        "tenant_id":  "tenant-default",
+        "indicator":  "ransomware:ragnarlocker:ragnar_team-announce-of-potential-\"wallofshamer\"",
+        "indicator_key":  "tenant-default::ransomware-leak::ransomware:ragnarlocker:ragnar_team-announce-of-potential-\"wallofshamer\"",
+        "type":  "ransomware-leak",
+        "source":  "ransomwatch",
+        "sources":  [
+                        "ransomwatch"
+                    ],
+        "confidence":  80,
+        "tags":  [
+                     "ransomware",
+                     "extortion",
+                     "leak-site",
+                     "ragnarlocker"
+                 ],
+        "actor":  "ragnarlocker",
+        "metadata":  {
+                         "actor":  "ragnarlocker",
+                         "sector":  null,
+                         "country":  null,
+                         "description":  null,
+                         "victim_name":  "Ragnar_Team Announce of Potential \"WallofShamer\"",
+                         "published_at":  null,
+                         "discovered_at":  "2020-11-10 00:00:00.000000"
+                     },
+        "raw_data":  {
+                         "discovered":  "2020-11-10 00:00:00.000000",
+                         "group_name":  "ragnarlocker",
+                         "post_title":  "Ragnar_Team Announce of Potential \"WallofShamer\""
+                     },
+        "sighting_count":  1,
+        "first_seen":  "2020-11-10T00:00:00+00:00",
+        "last_seen":  "2020-11-10T00:00:00+00:00",
+        "timestamp":  "2020-11-10T00:00:00+00:00",
+        "job_id":  null
+    },
+    {
+        "id":  "5e068f2d-0851-4b40-aef3-c45e141e1454",
+        "tenant_id":  "tenant-default",
+        "indicator":  "ransomware:ragnarlocker:leak-post-capcom",
+        "indicator_key":  "tenant-default::ransomware-leak::ransomware:ragnarlocker:leak-post-capcom",
+        "type":  "ransomware-leak",
+        "source":  "ransomwatch",
+        "sources":  [
+                        "ransomwatch"
+                    ],
+        "confidence":  80,
+        "tags":  [
+                     "ransomware",
+                     "extortion",
+                     "leak-site",
+                     "ragnarlocker"
+                 ],
+        "actor":  "ragnarlocker",
+        "metadata":  {
+                         "actor":  "ragnarlocker",
+                         "sector":  null,
+                         "country":  null,
+                         "description":  null,
+                         "victim_name":  "LEAK Post CAPCOM",
+                         "published_at":  null,
+                         "discovered_at":  "2020-11-08 00:00:00.000000"
+                     },
+        "raw_data":  {
+                         "discovered":  "2020-11-08 00:00:00.000000",
+                         "group_name":  "ragnarlocker",
+                         "post_title":  "LEAK Post CAPCOM"
+                     },
+        "sighting_count":  1,
+        "first_seen":  "2020-11-08T00:00:00+00:00",
+        "last_seen":  "2020-11-08T00:00:00+00:00",
+        "timestamp":  "2020-11-08T00:00:00+00:00",
+        "job_id":  null
+    },
+    {
+        "id":  "cb4432a8-7317-488a-9170-6f312abe2743",
+        "tenant_id":  "tenant-default",
+        "indicator":  "ransomware:ragnarlocker:leak-post-finsa",
+        "indicator_key":  "tenant-default::ransomware-leak::ransomware:ragnarlocker:leak-post-finsa",
+        "type":  "ransomware-leak",
+        "source":  "ransomwatch",
+        "sources":  [
+                        "ransomwatch"
+                    ],
+        "confidence":  80,
+        "tags":  [
+                     "ransomware",
+                     "extortion",
+                     "leak-site",
+                     "ragnarlocker"
+                 ],
+        "actor":  "ragnarlocker",
+        "metadata":  {
+                         "actor":  "ragnarlocker",
+                         "sector":  null,
+                         "country":  null,
+                         "description":  null,
+                         "victim_name":  "LEAK post FINSA",
+                         "published_at":  null,
+                         "discovered_at":  "2020-11-08 00:00:00.000000"
+                     },
+        "raw_data":  {
+                         "discovered":  "2020-11-08 00:00:00.000000",
+                         "group_name":  "ragnarlocker",
+                         "post_title":  "LEAK post FINSA"
+                     },
+        "sighting_count":  1,
+        "first_seen":  "2020-11-08T00:00:00+00:00",
+        "last_seen":  "2020-11-08T00:00:00+00:00",
+        "timestamp":  "2020-11-08T00:00:00+00:00",
+        "job_id":  null
+    },
+    {
+        "id":  "82889104-4600-4f33-ab5d-e57fb8e8c0e3",
+        "tenant_id":  "tenant-default",
+        "indicator":  "ransomware:ragnarlocker:official-appeal-to-dassault-falcon-jet",
+        "indicator_key":  "tenant-default::ransomware-leak::ransomware:ragnarlocker:official-appeal-to-dassault-falcon-jet",
+        "type":  "ransomware-leak",
+        "source":  "ransomwatch",
+        "sources":  [
+                        "ransomwatch"
+                    ],
+        "confidence":  80,
+        "tags":  [
+                     "ransomware",
+                     "extortion",
+                     "leak-site",
+                     "ragnarlocker"
+                 ],
+        "actor":  "ragnarlocker",
+        "metadata":  {
+                         "actor":  "ragnarlocker",
+                         "sector":  null,
+                         "country":  null,
+                         "description":  null,
+                         "victim_name":  "Official appeal to DASSAULT FALCON JET",
+                         "published_at":  null,
+                         "discovered_at":  "2020-11-01 00:00:00.000000"
+                     },
+        "raw_data":  {
+                         "discovered":  "2020-11-01 00:00:00.000000",
+                         "group_name":  "ragnarlocker",
+                         "post_title":  "Official appeal to DASSAULT FALCON JET"
+                     },
+        "sighting_count":  1,
+        "first_seen":  "2020-11-01T00:00:00+00:00",
+        "last_seen":  "2020-11-01T00:00:00+00:00",
+        "timestamp":  "2020-11-01T00:00:00+00:00",
+        "job_id":  null
+    },
+    {
+        "id":  "ea86f4b3-4026-43b1-941a-6885bee978b2",
+        "tenant_id":  "tenant-default",
+        "indicator":  "ransomware:ragnarlocker:dassault-falcon-jet",
+        "indicator_key":  "tenant-default::ransomware-leak::ransomware:ragnarlocker:dassault-falcon-jet",
+        "type":  "ransomware-leak",
+        "source":  "ransomwatch",
+        "sources":  [
+                        "ransomwatch"
+                    ],
+        "confidence":  80,
+        "tags":  [
+                     "ransomware",
+                     "extortion",
+                     "leak-site",
+                     "ragnarlocker"
+                 ],
+        "actor":  "ragnarlocker",
+        "metadata":  {
+                         "actor":  "ragnarlocker",
+                         "sector":  null,
+                         "country":  null,
+                         "description":  null,
+                         "victim_name":  "DASSAULT FALCON JET",
+                         "published_at":  null,
+                         "discovered_at":  "2020-10-30 00:00:00.000000"
+                     },
+        "raw_data":  {
+                         "discovered":  "2020-10-30 00:00:00.000000",
+                         "group_name":  "ragnarlocker",
+                         "post_title":  "DASSAULT FALCON JET"
+                     },
+        "sighting_count":  1,
+        "first_seen":  "2020-10-30T00:00:00+00:00",
+        "last_seen":  "2020-10-30T00:00:00+00:00",
+        "timestamp":  "2020-10-30T00:00:00+00:00",
+        "job_id":  null
+    },
+    {
+        "id":  "9d1352ca-5ed5-45fb-8985-fe9373eafc11",
+        "tenant_id":  "tenant-default",
+        "indicator":  "ransomware:ragnarlocker:security-breach-of-capcom-network",
+        "indicator_key":  "tenant-default::ransomware-leak::ransomware:ragnarlocker:security-breach-of-capcom-network",
+        "type":  "ransomware-leak",
+        "source":  "ransomwatch",
+        "sources":  [
+                        "ransomwatch"
+                    ],
+        "confidence":  86,
+        "tags":  [
+                     "ransomware",
+                     "extortion",
+                     "leak-site",
+                     "ragnarlocker"
+                 ],
+        "actor":  "ragnarlocker",
+        "metadata":  {
+                         "actor":  "ragnarlocker",
+                         "sector":  null,
+                         "country":  null,
+                         "description":  null,
+                         "victim_name":  "Security breach of CAPCOM network",
+                         "published_at":  null,
+                         "discovered_at":  "2020-10-20 00:00:00.000000"
+                     },
+        "raw_data":  {
+                         "discovered":  "2020-10-20 00:00:00.000000",
+                         "group_name":  "ragnarlocker",
+                         "post_title":  "Security breach of CAPCOM network"
+                     },
+        "sighting_count":  3,
+        "first_seen":  "2020-10-20T00:00:00+00:00",
+        "last_seen":  "2020-10-20T00:00:00+00:00",
+        "timestamp":  "2020-10-20T00:00:00+00:00",
+        "job_id":  null
+    },
+    {
+        "id":  "bef25b65-a7b2-43d1-891d-a6a506138da9",
+        "tenant_id":  "tenant-default",
+        "indicator":  "ransomware:ragnarlocker:security-breach-of-campari-group-network",
+        "indicator_key":  "tenant-default::ransomware-leak::ransomware:ragnarlocker:security-breach-of-campari-group-network",
+        "type":  "ransomware-leak",
+        "source":  "ransomwatch",
+        "sources":  [
+                        "ransomwatch"
+                    ],
+        "confidence":  86,
+        "tags":  [
+                     "ransomware",
+                     "extortion",
+                     "leak-site",
+                     "ragnarlocker"
+                 ],
+        "actor":  "ragnarlocker",
+        "metadata":  {
+                         "actor":  "ragnarlocker",
+                         "sector":  null,
+                         "country":  null,
+                         "description":  null,
+                         "victim_name":  "Security breach of Campari Group network",
+                         "published_at":  null,
+                         "discovered_at":  "2020-10-08 00:00:00.000000"
+                     },
+        "raw_data":  {
+                         "discovered":  "2020-10-08 00:00:00.000000",
+                         "group_name":  "ragnarlocker",
+                         "post_title":  "Security breach of Campari Group network"
+                     },
+        "sighting_count":  3,
+        "first_seen":  "2020-10-08T00:00:00+00:00",
+        "last_seen":  "2020-10-08T00:00:00+00:00",
+        "timestamp":  "2020-10-08T00:00:00+00:00",
+        "job_id":  null
+    },
+    {
+        "id":  "77ce43f6-6b35-4d56-81d1-dc99a32f7925",
+        "tenant_id":  "tenant-default",
+        "indicator":  "ransomware:ragnarlocker:biological-e.-ltd.-(be)-leak-post",
+        "indicator_key":  "tenant-default::ransomware-leak::ransomware:ragnarlocker:biological-e.-ltd.-(be)-leak-post",
+        "type":  "ransomware-leak",
+        "source":  "ransomwatch",
+        "sources":  [
+                        "ransomwatch"
+                    ],
+        "confidence":  86,
+        "tags":  [
+                     "ransomware",
+                     "extortion",
+                     "leak-site",
+                     "ragnarlocker"
+                 ],
+        "actor":  "ragnarlocker",
+        "metadata":  {
+                         "actor":  "ragnarlocker",
+                         "sector":  null,
+                         "country":  null,
+                         "description":  null,
+                         "victim_name":  "BIOLOGICAL E. Ltd. (BE) LEAK POST",
+                         "published_at":  null,
+                         "discovered_at":  "2020-09-27 00:00:00.000000"
+                     },
+        "raw_data":  {
+                         "discovered":  "2020-09-27 00:00:00.000000",
+                         "group_name":  "ragnarlocker",
+                         "post_title":  "BIOLOGICAL E. Ltd. (BE) LEAK POST"
+                     },
+        "sighting_count":  3,
+        "first_seen":  "2020-09-27T00:00:00+00:00",
+        "last_seen":  "2020-09-27T00:00:00+00:00",
+        "timestamp":  "2020-09-27T00:00:00+00:00",
+        "job_id":  null
+    },
+    {
+        "id":  "81f5507e-9348-4522-887f-805f7babe5a7",
+        "tenant_id":  "tenant-default",
+        "indicator":  "ransomware:ragnarlocker:insignia-environmental-company.",
+        "indicator_key":  "tenant-default::ransomware-leak::ransomware:ragnarlocker:insignia-environmental-company.",
+        "type":  "ransomware-leak",
+        "source":  "ransomwatch",
+        "sources":  [
+                        "ransomwatch"
+                    ],
+        "confidence":  86,
+        "tags":  [
+                     "ransomware",
+                     "extortion",
+                     "leak-site",
+                     "ragnarlocker"
+                 ],
+        "actor":  "ragnarlocker",
+        "metadata":  {
+                         "actor":  "ragnarlocker",
+                         "sector":  null,
+                         "country":  null,
+                         "description":  null,
+                         "victim_name":  "Insignia Environmental company.",
+                         "published_at":  null,
+                         "discovered_at":  "2020-07-13 00:00:00.000000"
+                     },
+        "raw_data":  {
+                         "discovered":  "2020-07-13 00:00:00.000000",
+                         "group_name":  "ragnarlocker",
+                         "post_title":  "Insignia Environmental company."
+                     },
+        "sighting_count":  3,
+        "first_seen":  "2020-07-13T00:00:00+00:00",
+        "last_seen":  "2020-07-13T00:00:00+00:00",
+        "timestamp":  "2020-07-13T00:00:00+00:00",
+        "job_id":  null
+    },
+    {
+        "id":  "a573ed85-228c-47a7-b2c5-65014b3306bb",
+        "tenant_id":  "tenant-default",
+        "indicator":  "ransomware:ragnarlocker:astro-industries,-inc.",
+        "indicator_key":  "tenant-default::ransomware-leak::ransomware:ragnarlocker:astro-industries,-inc.",
+        "type":  "ransomware-leak",
+        "source":  "ransomwatch",
+        "sources":  [
+                        "ransomwatch"
+                    ],
+        "confidence":  86,
+        "tags":  [
+                     "ransomware",
+                     "extortion",
+                     "leak-site",
+                     "ragnarlocker"
+                 ],
+        "actor":  "ragnarlocker",
+        "metadata":  {
+                         "actor":  "ragnarlocker",
+                         "sector":  null,
+                         "country":  null,
+                         "description":  null,
+                         "victim_name":  "Astro Industries, Inc.",
+                         "published_at":  null,
+                         "discovered_at":  "2020-06-22 00:00:00.000000"
+                     },
+        "raw_data":  {
+                         "discovered":  "2020-06-22 00:00:00.000000",
+                         "group_name":  "ragnarlocker",
+                         "post_title":  "Astro Industries, Inc."
+                     },
+        "sighting_count":  3,
+        "first_seen":  "2020-06-22T00:00:00+00:00",
+        "last_seen":  "2020-06-22T00:00:00+00:00",
+        "timestamp":  "2020-06-22T00:00:00+00:00",
+        "job_id":  null
+    },
+    {
+        "id":  "24ad7454-1d66-4da1-9bf7-7cf8a5ee9db6",
+        "tenant_id":  "tenant-default",
+        "indicator":  "ransomware:ragnarlocker:bailey\u0026galyen-attorney-at-law",
+        "indicator_key":  "tenant-default::ransomware-leak::ransomware:ragnarlocker:bailey\u0026galyen-attorney-at-law",
+        "type":  "ransomware-leak",
+        "source":  "ransomwatch",
+        "sources":  [
+                        "ransomwatch"
+                    ],
+        "confidence":  86,
+        "tags":  [
+                     "ransomware",
+                     "extortion",
+                     "leak-site",
+                     "ragnarlocker"
+                 ],
+        "actor":  "ragnarlocker",
+        "metadata":  {
+                         "actor":  "ragnarlocker",
+                         "sector":  null,
+                         "country":  null,
+                         "description":  null,
+                         "victim_name":  "Bailey\u0026Galyen Attorney at Law",
+                         "published_at":  null,
+                         "discovered_at":  "2020-06-22 00:00:00.000000"
+                     },
+        "raw_data":  {
+                         "discovered":  "2020-06-22 00:00:00.000000",
+                         "group_name":  "ragnarlocker",
+                         "post_title":  "Bailey\u0026Galyen Attorney at Law"
+                     },
+        "sighting_count":  3,
+        "first_seen":  "2020-06-22T00:00:00+00:00",
+        "last_seen":  "2020-06-22T00:00:00+00:00",
+        "timestamp":  "2020-06-22T00:00:00+00:00",
+        "job_id":  null
+    },
+    {
+        "id":  "cf0c29d1-d577-43c8-8e39-1b369902581c",
+        "tenant_id":  "tenant-default",
+        "indicator":  "ransomware:ragnarlocker:gst-autoleather-company-!",
+        "indicator_key":  "tenant-default::ransomware-leak::ransomware:ragnarlocker:gst-autoleather-company-!",
+        "type":  "ransomware-leak",
+        "source":  "ransomwatch",
+        "sources":  [
+                        "ransomwatch"
+                    ],
+        "confidence":  86,
+        "tags":  [
+                     "ransomware",
+                     "extortion",
+                     "leak-site",
+                     "ragnarlocker"
+                 ],
+        "actor":  "ragnarlocker",
+        "metadata":  {
+                         "actor":  "ragnarlocker",
+                         "sector":  null,
+                         "country":  null,
+                         "description":  null,
+                         "victim_name":  "GST Autoleather Company !",
+                         "published_at":  null,
+                         "discovered_at":  "2020-06-22 00:00:00.000000"
+                     },
+        "raw_data":  {
+                         "discovered":  "2020-06-22 00:00:00.000000",
+                         "group_name":  "ragnarlocker",
+                         "post_title":  "GST Autoleather Company !"
+                     },
+        "sighting_count":  3,
+        "first_seen":  "2020-06-22T00:00:00+00:00",
+        "last_seen":  "2020-06-22T00:00:00+00:00",
+        "timestamp":  "2020-06-22T00:00:00+00:00",
+        "job_id":  null
+    },
+    {
+        "id":  "2a54b2d0-9994-4e9b-87d3-d8126bfeb2aa",
+        "tenant_id":  "tenant-default",
+        "indicator":  "ransomware:ragnarlocker:new-leaks-from-soltek-pacific",
+        "indicator_key":  "tenant-default::ransomware-leak::ransomware:ragnarlocker:new-leaks-from-soltek-pacific",
+        "type":  "ransomware-leak",
+        "source":  "ransomwatch",
+        "sources":  [
+                        "ransomwatch"
+                    ],
+        "confidence":  86,
+        "tags":  [
+                     "ransomware",
+                     "extortion",
+                     "leak-site",
+                     "ragnarlocker"
+                 ],
+        "actor":  "ragnarlocker",
+        "metadata":  {
+                         "actor":  "ragnarlocker",
+                         "sector":  null,
+                         "country":  null,
+                         "description":  null,
+                         "victim_name":  "New leaks from SOLTEK PACIFIC",
+                         "published_at":  null,
+                         "discovered_at":  "2020-06-22 00:00:00.000000"
+                     },
+        "raw_data":  {
+                         "discovered":  "2020-06-22 00:00:00.000000",
+                         "group_name":  "ragnarlocker",
+                         "post_title":  "New leaks from SOLTEK PACIFIC"
+                     },
+        "sighting_count":  3,
+        "first_seen":  "2020-06-22T00:00:00+00:00",
+        "last_seen":  "2020-06-22T00:00:00+00:00",
+        "timestamp":  "2020-06-22T00:00:00+00:00",
+        "job_id":  null
+    },
+    {
+        "id":  "8b08913e-00de-426c-8e40-96ed2a13c0d4",
+        "tenant_id":  "tenant-default",
+        "indicator":  "ransomware:ragnarlocker:st-engineering",
+        "indicator_key":  "tenant-default::ransomware-leak::ransomware:ragnarlocker:st-engineering",
+        "type":  "ransomware-leak",
+        "source":  "ransomwatch",
+        "sources":  [
+                        "ransomwatch"
+                    ],
+        "confidence":  86,
+        "tags":  [
+                     "ransomware",
+                     "extortion",
+                     "leak-site",
+                     "ragnarlocker"
+                 ],
+        "actor":  "ragnarlocker",
+        "metadata":  {
+                         "actor":  "ragnarlocker",
+                         "sector":  null,
+                         "country":  null,
+                         "description":  null,
+                         "victim_name":  "ST Engineering",
+                         "published_at":  null,
+                         "discovered_at":  "2020-06-22 00:00:00.000000"
+                     },
+        "raw_data":  {
+                         "discovered":  "2020-06-22 00:00:00.000000",
+                         "group_name":  "ragnarlocker",
+                         "post_title":  "ST Engineering"
+                     },
+        "sighting_count":  3,
+        "first_seen":  "2020-06-22T00:00:00+00:00",
+        "last_seen":  "2020-06-22T00:00:00+00:00",
+        "timestamp":  "2020-06-22T00:00:00+00:00",
+        "job_id":  null
+    },
+    {
+        "id":  "4a673780-8807-49e2-b8c7-7193df777878",
+        "tenant_id":  "tenant-default",
+        "indicator":  "ransomware:ragnarlocker:leaks-from-company-edp-group",
+        "indicator_key":  "tenant-default::ransomware-leak::ransomware:ragnarlocker:leaks-from-company-edp-group",
+        "type":  "ransomware-leak",
+        "source":  "ransomwatch",
+        "sources":  [
+                        "ransomwatch"
+                    ],
+        "confidence":  86,
+        "tags":  [
+                     "ransomware",
+                     "extortion",
+                     "leak-site",
+                     "ragnarlocker"
+                 ],
+        "actor":  "ragnarlocker",
+        "metadata":  {
+                         "actor":  "ragnarlocker",
+                         "sector":  null,
+                         "country":  null,
+                         "description":  null,
+                         "victim_name":  "Leaks from company EDP Group",
+                         "published_at":  null,
+                         "discovered_at":  "2020-06-19 00:00:00.000000"
+                     },
+        "raw_data":  {
+                         "discovered":  "2020-06-19 00:00:00.000000",
+                         "group_name":  "ragnarlocker",
+                         "post_title":  "Leaks from company EDP Group"
+                     },
+        "sighting_count":  3,
+        "first_seen":  "2020-06-19T00:00:00+00:00",
+        "last_seen":  "2020-06-19T00:00:00+00:00",
+        "timestamp":  "2020-06-19T00:00:00+00:00",
+        "job_id":  null
+    },
+    {
+        "id":  "7fabcf86-c5b0-4bac-859e-116d169e470c",
+        "tenant_id":  "tenant-default",
+        "indicator":  "ransomware:ragnarlocker:leaks-from-company-omniga-gmbh-\u0026-co.",
+        "indicator_key":  "tenant-default::ransomware-leak::ransomware:ragnarlocker:leaks-from-company-omniga-gmbh-\u0026-co.",
+        "type":  "ransomware-leak",
+        "source":  "ransomwatch",
+        "sources":  [
+                        "ransomwatch"
+                    ],
+        "confidence":  86,
+        "tags":  [
+                     "ransomware",
+                     "extortion",
+                     "leak-site",
+                     "ragnarlocker"
+                 ],
+        "actor":  "ragnarlocker",
+        "metadata":  {
+                         "actor":  "ragnarlocker",
+                         "sector":  null,
+                         "country":  null,
+                         "description":  null,
+                         "victim_name":  "Leaks from company Omniga GmbH \u0026 Co.",
+                         "published_at":  null,
+                         "discovered_at":  "2020-06-19 00:00:00.000000"
+                     },
+        "raw_data":  {
+                         "discovered":  "2020-06-19 00:00:00.000000",
+                         "group_name":  "ragnarlocker",
+                         "post_title":  "Leaks from company Omniga GmbH \u0026 Co."
+                     },
+        "sighting_count":  3,
+        "first_seen":  "2020-06-19T00:00:00+00:00",
+        "last_seen":  "2020-06-19T00:00:00+00:00",
+        "timestamp":  "2020-06-19T00:00:00+00:00",
+        "job_id":  null
+    },
+    {
+        "id":  "8d2fd548-eb2b-423e-8eac-220b48be05a1",
+        "tenant_id":  "tenant-default",
+        "indicator":  "ransomware:ragnarlocker:brunner-announce-â-hello-world-!",
+        "indicator_key":  "tenant-default::ransomware-leak::ransomware:ragnarlocker:brunner-announce-â-hello-world-!",
+        "type":  "ransomware-leak",
+        "source":  "ransomwatch",
+        "sources":  [
+                        "ransomwatch"
+                    ],
+        "confidence":  86,
+        "tags":  [
+                     "ransomware",
+                     "extortion",
+                     "leak-site",
+                     "ragnarlocker"
+                 ],
+        "actor":  "ragnarlocker",
+        "metadata":  {
+                         "actor":  "ragnarlocker",
+                         "sector":  null,
+                         "country":  null,
+                         "description":  null,
+                         "victim_name":  "Brunner Announce â Hello World !",
+                         "published_at":  null,
+                         "discovered_at":  "2020-06-11 00:00:00.000000"
+                     },
+        "raw_data":  {
+                         "discovered":  "2020-06-11 00:00:00.000000",
+                         "group_name":  "ragnarlocker",
+                         "post_title":  "Brunner Announce â Hello World !"
+                     },
+        "sighting_count":  3,
+        "first_seen":  "2020-06-11T00:00:00+00:00",
+        "last_seen":  "2020-06-11T00:00:00+00:00",
+        "timestamp":  "2020-06-11T00:00:00+00:00",
+        "job_id":  null
+    },
+    {
+        "id":  "c595296f-93e2-4b9d-8124-bdbd9fc17db2",
+        "tenant_id":  "tenant-default",
+        "indicator":  "ransomware:ragnarlocker:leakage-from-company-catania,-mahon-\u0026-rider,-pllc",
+        "indicator_key":  "tenant-default::ransomware-leak::ransomware:ragnarlocker:leakage-from-company-catania,-mahon-\u0026-rider,-pllc",
+        "type":  "ransomware-leak",
+        "source":  "ransomwatch",
+        "sources":  [
+                        "ransomwatch"
+                    ],
+        "confidence":  86,
+        "tags":  [
+                     "ransomware",
+                     "extortion",
+                     "leak-site",
+                     "ragnarlocker"
+                 ],
+        "actor":  "ragnarlocker",
+        "metadata":  {
+                         "actor":  "ragnarlocker",
+                         "sector":  null,
+                         "country":  null,
+                         "description":  null,
+                         "victim_name":  "Leakage from company Catania, Mahon \u0026 Rider, PLLC",
+                         "published_at":  null,
+                         "discovered_at":  "2020-06-11 00:00:00.000000"
+                     },
+        "raw_data":  {
+                         "discovered":  "2020-06-11 00:00:00.000000",
+                         "group_name":  "ragnarlocker",
+                         "post_title":  "Leakage from company Catania, Mahon \u0026 Rider, PLLC"
+                     },
+        "sighting_count":  3,
+        "first_seen":  "2020-06-11T00:00:00+00:00",
+        "last_seen":  "2020-06-11T00:00:00+00:00",
+        "timestamp":  "2020-06-11T00:00:00+00:00",
+        "job_id":  null
+    },
+    {
+        "id":  "c1ed998c-ef2d-4b13-86b4-493391135265",
+        "tenant_id":  "tenant-default",
+        "indicator":  "ransomware:ragnarlocker:leaks-company-birch-communications-inc.",
+        "indicator_key":  "tenant-default::ransomware-leak::ransomware:ragnarlocker:leaks-company-birch-communications-inc.",
+        "type":  "ransomware-leak",
+        "source":  "ransomwatch",
+        "sources":  [
+                        "ransomwatch"
+                    ],
+        "confidence":  86,
+        "tags":  [
+                     "ransomware",
+                     "extortion",
+                     "leak-site",
+                     "ragnarlocker"
+                 ],
+        "actor":  "ragnarlocker",
+        "metadata":  {
+                         "actor":  "ragnarlocker",
+                         "sector":  null,
+                         "country":  null,
+                         "description":  null,
+                         "victim_name":  "Leaks Company Birch Communications inc.",
+                         "published_at":  null,
+                         "discovered_at":  "2020-06-10 00:00:00.000000"
+                     },
+        "raw_data":  {
+                         "discovered":  "2020-06-10 00:00:00.000000",
+                         "group_name":  "ragnarlocker",
+                         "post_title":  "Leaks Company Birch Communications inc."
+                     },
+        "sighting_count":  3,
+        "first_seen":  "2020-06-10T00:00:00+00:00",
+        "last_seen":  "2020-06-10T00:00:00+00:00",
+        "timestamp":  "2020-06-10T00:00:00+00:00",
+        "job_id":  null
+    },
+    {
+        "id":  "daa018d8-c110-4c29-86cb-fd48d9766528",
+        "tenant_id":  "tenant-default",
+        "indicator":  "ransomware:lorenz:windemuller",
+        "indicator_key":  "tenant-default::ransomware-leak::ransomware:lorenz:windemuller",
+        "type":  "ransomware-leak",
+        "source":  "ransomwatch",
+        "sources":  [
+                        "ransomwatch"
+                    ],
+        "confidence":  86,
+        "tags":  [
+                     "ransomware",
+                     "extortion",
+                     "leak-site",
+                     "lorenz"
+                 ],
+        "actor":  "lorenz",
+        "metadata":  {
+                         "actor":  "lorenz",
+                         "sector":  null,
+                         "country":  null,
+                         "description":  null,
+                         "victim_name":  "Windemuller",
+                         "published_at":  null,
+                         "discovered_at":  "2020-01-12 00:00:00.000000"
+                     },
+        "raw_data":  {
+                         "discovered":  "2020-01-12 00:00:00.000000",
+                         "group_name":  "lorenz",
+                         "post_title":  "Windemuller"
+                     },
+        "sighting_count":  3,
+        "first_seen":  "2020-01-12T00:00:00+00:00",
+        "last_seen":  "2020-01-12T00:00:00+00:00",
+        "timestamp":  "2020-01-12T00:00:00+00:00",
+        "job_id":  null
+    }
+]

@@ -1,0 +1,33 @@
+# Copy this file to .dev.vars for local `wrangler dev` testing.
+# Never commit .dev.vars or real Supabase secret keys to Git.
+
+# Supabase Postgres credentials (leave SUPABASE_SECRET_KEY unset to use local in-memory fallback)
+# Set in production via:
+#   wrangler secret put SUPABASE_SECRET_KEY
+#   wrangler secret put API_KEY_PEPPER
+SUPABASE_URL=https://oykfkefdhvvbhynzppfv.supabase.co
+SUPABASE_SECRET_KEY=sb_secret_your_supabase_secret_key_here
+# Legacy fallback name also supported if needed:
+# SUPABASE_SERVICE_ROLE_KEY=your_supabase_service_role_key_here
+# Optional publishable/anon key if frontend Supabase Auth is enabled later
+SUPABASE_ANON_KEY=your_supabase_anon_key_here
+
+# HMAC pepper used to hash X-API-Key records
+API_KEY_PEPPER=dev-local-pepper-change-in-production
+
+# Optional bootstrap key for local/first-run access before generating tenant keys via /api/v1/api-keys
+AOSINT_BOOTSTRAP_API_KEY=aosint_test_local_dev_bootstrap_key
+AOSINT_BOOTSTRAP_TENANT_ID=tenant-default
+
+# External OSINT Feed Keys (set via `wrangler secret put` in production)
+HIBP_API_KEY=your_hibp_api_key_here
+DEHASHED_API_KEY=your_dehashed_api_key_here
+DEHASHED_EMAIL=analyst@example.com
+SHODAN_API_KEY=your_shodan_api_key_here
+
+# Comma-separated watchlists scanned by the 6-hour scheduled cron ingestion job
+WATCHLIST_DOMAINS=example.com
+WATCHLIST_EMAILS=security@example.com
+
+# Allow http://localhost webhook targets during local wrangler dev
+ALLOW_LOCALHOST_WEBHOOKS=true

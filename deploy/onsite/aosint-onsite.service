@@ -1,0 +1,27 @@
+﻿[Unit]
+Description=AOSINT Onsite Air-Gapped Threat Intelligence & DFIR Platform
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=aosint
+Group=aosint
+WorkingDirectory=/opt/aosint
+EnvironmentFile=/etc/aosint/aosint.env
+ExecStart=/opt/aosint/apps/api/node_modules/.bin/tsx /opt/aosint/apps/api/src/server.node.ts
+Restart=always
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=aosint-onsite
+
+# Filesystem & privilege hardening
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/lib/aosint
+
+[Install]
+WantedBy=multi-user.target

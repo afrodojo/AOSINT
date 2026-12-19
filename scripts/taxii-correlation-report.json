@@ -1,0 +1,51 @@
+﻿{
+    "owner":  "Emerging Defense Solutions",
+    "checked_utc":  "2026-12-16T16:36:51.4944917Z",
+    "bundle_path":  ".\\scripts\\taxii-hunt-bundle.json",
+    "total_objects":  2,
+    "matched_count":  2,
+    "ingested_count":  2,
+    "dry_run":  false,
+    "matches":  [
+                    {
+                        "stix_id":  null,
+                        "stix_type":  null,
+                        "provenance":  null,
+                        "indicator_defanged":  null,
+                        "matched_incidents":  [
+                                                  "INC-2026-104"
+                                              ]
+                    },
+                    {
+                        "stix_id":  null,
+                        "stix_type":  null,
+                        "provenance":  null,
+                        "indicator_defanged":  null,
+                        "matched_incidents":  [
+                                                  "INC-2026-104"
+                                              ]
+                    }
+                ],
+    "evidence_logged":  [
+                            {
+                                "id":  "EVD-7249",
+                                "incidentId":  "INC-2026-104",
+                                "artifactName":  ".json",
+                                "kind":  "STIX/",
+                                "sha256":  "0fdcf08e797278149606f329d19a2ea74f96a16c7acc75980977f245e37eb64b",
+                                "collectedBy":  "Antigravity / SOC Pipeline",
+                                "collectedAt":  "2026-12-16T16:36:51.232+00:00",
+                                "custodyNote":  "Provenance= | Indicator= | Labels="
+                            },
+                            {
+                                "id":  "EVD-1965",
+                                "incidentId":  "INC-2026-104",
+                                "artifactName":  ".json",
+                                "kind":  "STIX/",
+                                "sha256":  "c59ef2ebfc1ec2c90bb508872bb62c7571cdc54131e843c278570c5b36abe11b",
+                                "collectedBy":  "Antigravity / SOC Pipeline",
+                                "collectedAt":  "2026-12-16T16:36:52.294+00:00",
+                                "custodyNote":  "Provenance= | Indicator= | Labels="
+                            }
+                        ]
+}

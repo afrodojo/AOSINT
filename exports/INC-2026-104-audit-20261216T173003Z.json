@@ -1,0 +1,203 @@
+﻿{
+    "incident":  {
+                     "id":  "INC-2026-104",
+                     "title":  "Suspicious C2 \u0026 Credential Harvest Attempt on Edge Gateway",
+                     "severity":  "High",
+                     "status":  "Containing",
+                     "aptGroup":  "APT-X / LockBit-Cluster",
+                     "linkedIndicators":  [
+                                              "198[.]51[.]100[.]42",
+                                              "auth-sync[.]example[.]com"
+                                          ],
+                     "updatedAt":  "2026-12-16T13:13:21.564715+00:00"
+                 },
+    "worker_version":  "06704f6d-2b61-4e49-837c-fff1d266072a",
+    "exported_at":  "2026-12-16T17:30:03.7418433Z",
+    "evidence":  [
+                     {
+                         "id":  "EVD-1589",
+                         "incidentId":  "INC-2026-104",
+                         "artifactName":  "gods-eye-view-198.51.100.42.json",
+                         "kind":  "spatial-observable/json",
+                         "sha256":  "d9af6704229bceb46f6d82caabe218e09de658af762063b890ebfa7db6b7e3c9",
+                         "collectedBy":  "AOSINT / SOC Pipeline",
+                         "collectedAt":  "2026-12-16T17:28:09.205+00:00",
+                         "custodyNote":  "Source=gods-eye-view | Indicator=198.51.100.42 | Coords=38.9072,-77.0369 | Confidence=80 | Labels=gods-eye-view,spatial-intel,layer:telemetry"
+                     },
+                     {
+                         "id":  "EVD-1581",
+                         "incidentId":  "INC-2026-104",
+                         "artifactName":  "gods-eye-view-198.51.100.88.json",
+                         "kind":  "spatial-observable/json",
+                         "sha256":  "6187648317ea333cd38928db22f38b8f238c995440f867bb3b65be7199fb5776",
+                         "collectedBy":  "AOSINT / SOC Pipeline",
+                         "collectedAt":  "2026-12-16T17:28:08.825+00:00",
+                         "custodyNote":  "Source=gods-eye-view | Indicator=198.51.100.88 | Coords=36.8508,-76.2859 | Confidence=78 | Labels=gods-eye-view,spatial-intel,layer:maritime"
+                     },
+                     {
+                         "id":  "EVD-1994",
+                         "incidentId":  "INC-2026-104",
+                         "artifactName":  "gods-eye-view-203.0.113.14.json",
+                         "kind":  "spatial-observable/json",
+                         "sha256":  "9f220cd85cf40da3027953371ad1a0937e5072b287d5c3d3a8ed64771ba76abd",
+                         "collectedBy":  "AOSINT / SOC Pipeline",
+                         "collectedAt":  "2026-12-16T17:24:06.011+00:00",
+                         "custodyNote":  "Source=gods-eye-view | Indicator=203.0.113.14 | Coords=38.8951,-77.0364 | Confidence=85 | Labels=gods-eye-view,spatial-intel,layer:telemetry"
+                     },
+                     {
+                         "id":  "EVD-1965",
+                         "incidentId":  "INC-2026-104",
+                         "artifactName":  ".json",
+                         "kind":  "STIX/",
+                         "sha256":  "c59ef2ebfc1ec2c90bb508872bb62c7571cdc54131e843c278570c5b36abe11b",
+                         "collectedBy":  "Antigravity / SOC Pipeline",
+                         "collectedAt":  "2026-12-16T16:36:52.294+00:00",
+                         "custodyNote":  "Provenance= | Indicator= | Labels="
+                     },
+                     {
+                         "id":  "EVD-7249",
+                         "incidentId":  "INC-2026-104",
+                         "artifactName":  ".json",
+                         "kind":  "STIX/",
+                         "sha256":  "0fdcf08e797278149606f329d19a2ea74f96a16c7acc75980977f245e37eb64b",
+                         "collectedBy":  "Antigravity / SOC Pipeline",
+                         "collectedAt":  "2026-12-16T16:36:51.232+00:00",
+                         "custodyNote":  "Provenance= | Indicator= | Labels="
+                     },
+                     {
+                         "id":  "EVD-9025",
+                         "incidentId":  "INC-2026-104",
+                         "artifactName":  ".json",
+                         "kind":  "STIX/",
+                         "sha256":  "c59ef2ebfc1ec2c90bb508872bb62c7571cdc54131e843c278570c5b36abe11b",
+                         "collectedBy":  "Antigravity / SOC Pipeline",
+                         "collectedAt":  "2026-12-16T16:32:16.215+00:00",
+                         "custodyNote":  "Provenance= | Indicator= | Labels="
+                     },
+                     {
+                         "id":  "EVD-3638",
+                         "incidentId":  "INC-2026-104",
+                         "artifactName":  ".json",
+                         "kind":  "STIX/",
+                         "sha256":  "0fdcf08e797278149606f329d19a2ea74f96a16c7acc75980977f245e37eb64b",
+                         "collectedBy":  "Antigravity / SOC Pipeline",
+                         "collectedAt":  "2026-12-16T16:32:15.77+00:00",
+                         "custodyNote":  "Provenance= | Indicator= | Labels="
+                     },
+                     {
+                         "id":  "EVD-9001",
+                         "incidentId":  "INC-2026-104",
+                         "artifactName":  "dns-nxdomain-extract.json",
+                         "kind":  "Network/DNS",
+                         "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                         "collectedBy":  "SOC Lead",
+                         "collectedAt":  "2026-12-16T13:13:21.564715+00:00",
+                         "custodyNote":  "Initial chain-of-custody snapshot for Emerging Defense Solutions investigation."
+                     }
+                 ],
+    "gods_eye_observables":  [
+                                 {
+                                     "id":  "a67a8135-ce97-40c3-b91c-79c5ae4c8ea5",
+                                     "tenant_id":  "ten_5585dce6",
+                                     "indicator":  "203.0.113.14",
+                                     "indicator_key":  "ten_5585dce6::ipv4-addr::203.0.113.14",
+                                     "type":  "ipv4-addr",
+                                     "source":  "gods-eye-view",
+                                     "sources":  [
+                                                     "gods-eye-view"
+                                                 ],
+                                     "confidence":  85,
+                                     "tags":  [
+                                                  "gods-eye-view",
+                                                  "spatial-intel",
+                                                  "layer:telemetry"
+                                              ],
+                                     "actor":  null,
+                                     "metadata":  {
+                                                      "layer":  "telemetry",
+                                                      "coordinates":  {
+                                                                          "lat":  38.8951,
+                                                                          "lon":  -77.0364
+                                                                      },
+                                                      "observed_at":  "2026-12-16T17:20:22.4013167Z"
+                                                  },
+                                     "raw_data":  {
+
+                                                  },
+                                     "sighting_count":  1,
+                                     "first_seen":  "2026-12-16T17:20:22.401+00:00",
+                                     "last_seen":  "2026-12-16T17:20:22.401+00:00",
+                                     "timestamp":  "2026-12-16T17:20:22.401+00:00",
+                                     "job_id":  null
+                                 },
+                                 {
+                                     "id":  "17eb3474-4c40-456c-a167-4951b5e6fea5",
+                                     "tenant_id":  "ten_5585dce6",
+                                     "indicator":  "198.51.100.88",
+                                     "indicator_key":  "ten_5585dce6::ipv4-addr::198.51.100.88",
+                                     "type":  "ipv4-addr",
+                                     "source":  "gods-eye-view",
+                                     "sources":  [
+                                                     "gods-eye-view"
+                                                 ],
+                                     "confidence":  78,
+                                     "tags":  [
+                                                  "gods-eye-view",
+                                                  "spatial-intel",
+                                                  "layer:maritime"
+                                              ],
+                                     "actor":  null,
+                                     "metadata":  {
+                                                      "layer":  "maritime",
+                                                      "coordinates":  {
+                                                                          "lat":  36.8508,
+                                                                          "lon":  -76.2859
+                                                                      },
+                                                      "observed_at":  "2026-12-16T17:20:22.4013167Z"
+                                                  },
+                                     "raw_data":  {
+
+                                                  },
+                                     "sighting_count":  1,
+                                     "first_seen":  "2026-12-16T17:20:22.401+00:00",
+                                     "last_seen":  "2026-12-16T17:20:22.401+00:00",
+                                     "timestamp":  "2026-12-16T17:20:22.401+00:00",
+                                     "job_id":  null
+                                 },
+                                 {
+                                     "id":  "f6e0622c-cc1b-4ab1-86b3-83b54843840b",
+                                     "tenant_id":  "ten_5585dce6",
+                                     "indicator":  "198.51.100.42",
+                                     "indicator_key":  "ten_5585dce6::ipv4-addr::198.51.100.42",
+                                     "type":  "ipv4-addr",
+                                     "source":  "gods-eye-view",
+                                     "sources":  [
+                                                     "gods-eye-view"
+                                                 ],
+                                     "confidence":  80,
+                                     "tags":  [
+                                                  "gods-eye-view",
+                                                  "spatial-intel",
+                                                  "layer:telemetry"
+                                              ],
+                                     "actor":  null,
+                                     "metadata":  {
+                                                      "layer":  "telemetry",
+                                                      "coordinates":  {
+                                                                          "lat":  38.9072,
+                                                                          "lon":  -77.0369
+                                                                      },
+                                                      "observed_at":  "2026-12-16T16:27:55.6322691Z"
+                                                  },
+                                     "raw_data":  {
+
+                                                  },
+                                     "sighting_count":  1,
+                                     "first_seen":  "2026-12-16T16:27:55.632+00:00",
+                                     "last_seen":  "2026-12-16T16:27:55.632+00:00",
+                                     "timestamp":  "2026-12-16T16:27:55.632+00:00",
+                                     "job_id":  null
+                                 }
+                             ],
+    "evidence_count":  8
+}

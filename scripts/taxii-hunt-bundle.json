@@ -1,0 +1,24 @@
+﻿{
+  "type": "bundle",
+  "id": "bundle--8f4b2a10-9c3d-4e5f-a1b2-c3d4e5f60718",
+  "objects": [
+    {
+      "type": "indicator",
+      "id": "indicator--11111111-2222-4333-8444-555555555555",
+      "spec_version": "2.1",
+      "name": "Edge Gateway C2 IP",
+      "pattern": "[ipv4-addr:value = '198.51.100.42']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--22222222-3333-4444-8555-666666666666",
+      "spec_version": "2.1",
+      "name": "Credential Harvest Domain",
+      "pattern": "[domain-name:value = 'auth-sync.example.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z"
+    }
+  ]
+}

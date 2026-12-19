@@ -1,0 +1,29 @@
+{
+  "name": "aosint-monorepo",
+  "private": true,
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "dev": "turbo run dev",
+    "dev:worker": "wrangler dev",
+    "types:worker": "wrangler types",
+    "build": "turbo run build",
+    "build:web": "pnpm --filter @aosint/web build",
+    "deploy": "pnpm build:web && wrangler deploy",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "turbo run lint"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.49.1",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250101.0",
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.0",
+    "turbo": "^2.0.0",
+    "typescript": "^5.4.0",
+    "vitest": "^2.1.8",
+    "wrangler": "^4.173.1"
+  }
+}

@@ -1,0 +1,23 @@
+﻿[Unit]
+Description=AOSINT Onsite SQLite Atomic Snapshot Backup
+After=aosint-onsite.service
+Wants=aosint-onsite.service
+
+[Service]
+Type=oneshot
+User=aosint
+Group=aosint
+EnvironmentFile=-/etc/aosint/aosint.env
+Environment=AOSINT_DB_PATH=/var/lib/aosint/aosint-onsite.db
+Environment=RETENTION_DAYS=14
+ExecStart=/usr/bin/env bash /opt/aosint/deploy/onsite/backup-sqlite.sh /var/lib/aosint/backups
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=aosint-backup
+
+# Filesystem & privilege hardening
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/lib/aosint

@@ -1,0 +1,129 @@
+﻿{
+    "type":  "bundle",
+    "id":  "bundle--6ac2ef6c-6496-42a3-b7ac-b4a5b252155f",
+    "objects":  [
+                    {
+                        "type":  "identity",
+                        "spec_version":  "2.1",
+                        "id":  "identity--9e204b4f-2c23-4ba6-9b54-d469b82aa5d4",
+                        "created":  "2026-12-16T17:26:48.905Z",
+                        "modified":  "2026-12-16T17:26:48.905Z",
+                        "name":  "AOSINT (Emerging Defense Test SOC)",
+                        "identity_class":  "system"
+                    },
+                    {
+                        "type":  "indicator",
+                        "spec_version":  "2.1",
+                        "id":  "indicator--46f2cc04-c7f3-49d6-a74e-4a80048a7b31",
+                        "created_by_ref":  "identity--9e204b4f-2c23-4ba6-9b54-d469b82aa5d4",
+                        "created":  "2026-12-16T17:20:22.401+00:00",
+                        "modified":  "2026-12-16T17:20:22.401+00:00",
+                        "name":  "ipv4-addr: 203.0.113.14",
+                        "description":  "Observed by gods-eye-view (1 sightings).",
+                        "indicator_types":  [
+                                                "gods-eye-view",
+                                                "spatial-intel",
+                                                "layer:telemetry"
+                                            ],
+                        "pattern":  "[ipv4-addr:value = \u0027203.0.113.14\u0027]",
+                        "pattern_type":  "stix",
+                        "valid_from":  "2026-12-16T17:20:22.401+00:00",
+                        "confidence":  85,
+                        "labels":  [
+                                       "gods-eye-view",
+                                       "spatial-intel",
+                                       "layer:telemetry"
+                                   ],
+                        "x_aosint_observable_id":  "a67a8135-ce97-40c3-b91c-79c5ae4c8ea5",
+                        "x_aosint_source":  "gods-eye-view",
+                        "x_aosint_sources":  [
+                                                 "gods-eye-view"
+                                             ],
+                        "x_aosint_sighting_count":  1,
+                        "x_aosint_metadata":  {
+                                                  "layer":  "telemetry",
+                                                  "coordinates":  {
+                                                                      "lat":  38.8951,
+                                                                      "lon":  -77.0364
+                                                                  },
+                                                  "observed_at":  "2026-12-16T17:20:22.4013167Z"
+                                              }
+                    },
+                    {
+                        "type":  "indicator",
+                        "spec_version":  "2.1",
+                        "id":  "indicator--16067503-91d2-45aa-a6af-a203bc2dab09",
+                        "created_by_ref":  "identity--9e204b4f-2c23-4ba6-9b54-d469b82aa5d4",
+                        "created":  "2026-12-16T17:20:22.401+00:00",
+                        "modified":  "2026-12-16T17:20:22.401+00:00",
+                        "name":  "ipv4-addr: 198.51.100.88",
+                        "description":  "Observed by gods-eye-view (1 sightings).",
+                        "indicator_types":  [
+                                                "gods-eye-view",
+                                                "spatial-intel",
+                                                "layer:maritime"
+                                            ],
+                        "pattern":  "[ipv4-addr:value = \u0027198.51.100.88\u0027]",
+                        "pattern_type":  "stix",
+                        "valid_from":  "2026-12-16T17:20:22.401+00:00",
+                        "confidence":  78,
+                        "labels":  [
+                                       "gods-eye-view",
+                                       "spatial-intel",
+                                       "layer:maritime"
+                                   ],
+                        "x_aosint_observable_id":  "17eb3474-4c40-456c-a167-4951b5e6fea5",
+                        "x_aosint_source":  "gods-eye-view",
+                        "x_aosint_sources":  [
+                                                 "gods-eye-view"
+                                             ],
+                        "x_aosint_sighting_count":  1,
+                        "x_aosint_metadata":  {
+                                                  "layer":  "maritime",
+                                                  "coordinates":  {
+                                                                      "lat":  36.8508,
+                                                                      "lon":  -76.2859
+                                                                  },
+                                                  "observed_at":  "2026-12-16T17:20:22.4013167Z"
+                                              }
+                    },
+                    {
+                        "type":  "indicator",
+                        "spec_version":  "2.1",
+                        "id":  "indicator--955a190b-2365-4877-90c1-b639a6a595ab",
+                        "created_by_ref":  "identity--9e204b4f-2c23-4ba6-9b54-d469b82aa5d4",
+                        "created":  "2026-12-16T16:27:55.632+00:00",
+                        "modified":  "2026-12-16T16:27:55.632+00:00",
+                        "name":  "ipv4-addr: 198.51.100.42",
+                        "description":  "Observed by gods-eye-view (1 sightings).",
+                        "indicator_types":  [
+                                                "gods-eye-view",
+                                                "spatial-intel",
+                                                "layer:telemetry"
+                                            ],
+                        "pattern":  "[ipv4-addr:value = \u0027198.51.100.42\u0027]",
+                        "pattern_type":  "stix",
+                        "valid_from":  "2026-12-16T16:27:55.632+00:00",
+                        "confidence":  80,
+                        "labels":  [
+                                       "gods-eye-view",
+                                       "spatial-intel",
+                                       "layer:telemetry"
+                                   ],
+                        "x_aosint_observable_id":  "f6e0622c-cc1b-4ab1-86b3-83b54843840b",
+                        "x_aosint_source":  "gods-eye-view",
+                        "x_aosint_sources":  [
+                                                 "gods-eye-view"
+                                             ],
+                        "x_aosint_sighting_count":  1,
+                        "x_aosint_metadata":  {
+                                                  "layer":  "telemetry",
+                                                  "coordinates":  {
+                                                                      "lat":  38.9072,
+                                                                      "lon":  -77.0369
+                                                                  },
+                                                  "observed_at":  "2026-12-16T16:27:55.6322691Z"
+                                              }
+                    }
+                ]
+}

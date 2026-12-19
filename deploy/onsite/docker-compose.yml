@@ -1,0 +1,25 @@
+﻿services:
+  aosint:
+    build:
+      context: ../..
+      dockerfile: deploy/onsite/Dockerfile
+    image: aosint-onsite:latest
+    container_name: aosint-onsite
+    restart: unless-stopped
+    ports:
+      - "8787:8787"
+    environment:
+      PORT: "8787"
+      AIRGAP_MODE: "true"
+      AOSINT_DATA_DIR: "/var/lib/aosint"
+      AOSINT_TENANT_NAME: "Onsite Air-Gapped SOC"
+      AOSINT_BOOTSTRAP_TENANT_ID: "ten_onsite_local"
+      AOSINT_BOOTSTRAP_API_KEY: "${AOSINT_BOOTSTRAP_API_KEY:-aosint_onsite_change_me_now}"
+      AOSINT_API_KEY_PEPPER: "${AOSINT_API_KEY_PEPPER:-change-this-onsite-pepper}"
+      # Optional: point to an internal LAN Gods Eye View / MISP / STIX server inside the enclave
+      GODS_EYE_VIEW_URL: "${GODS_EYE_VIEW_URL:-}"
+    volumes:
+      - aosint_data:/var/lib/aosint
+
+volumes:
+  aosint_data:
