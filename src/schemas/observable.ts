@@ -23,8 +23,8 @@ export const NormalizedObservableSchema = z.object({
         )
       )
     ),
-  metadata: z.record(z.unknown()).default({}),
-  raw_data: z.record(z.unknown()).default({}),
+  metadata: z.record(z.string(), z.unknown()).default({}),
+  raw_data: z.record(z.string(), z.unknown()).default({}),
   timestamp: z
     .string()
     .refine((val) => !Number.isNaN(Date.parse(val)), 'timestamp must be a valid ISO-8601 date string')
