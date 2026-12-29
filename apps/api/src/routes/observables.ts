@@ -3,7 +3,6 @@ import { z } from 'zod';
 import {
   NormalizedObservable,
   ObservableDeduplicator,
-  ObservableFilterSchema,
   StoredObservableRecord,
   defangDeep,
   dispatchMatchingWebhooks,
@@ -38,6 +37,21 @@ const ingestBodySchema = z.discriminatedUnion('format', [
     breaches: z.array(z.record(z.unknown())).min(1).max(250),
   }),
 ]);
+
+const ObservableFilterSchema = z.object({
+  type: z.string().optional(),
+  tags: z.array(z.string()).optional(),
+  actor: z.string().optional(),
+  source: z.string().optional(),
+  minConfidence: z.coerce.number().optional(),
+  maxConfidence: z.coerce.number().optional(),
+  q: z.string().optional(),
+  since: z.string().optional(),
+  until: z.string().optional(),
+  limit: z.coerce.number().int().min(1).max(500).default(100),
+  offset: z.coerce.number().int().min(0).default(0),
+  sort: z.string().optional(),
+});
 
 export function parseObservableFilterFromQuery(query: Record<string, string | undefined>) {
   const tagsRaw = query.tag || query.tags;
